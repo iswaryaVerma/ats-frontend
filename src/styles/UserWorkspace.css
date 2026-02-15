@@ -1,0 +1,129 @@
+.user-workspace-body {
+  background: linear-gradient(135deg, #9face6 0%, #74ebd5 100%);
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* User Info */
+.user-info {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.username {
+  font-weight: 500;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.logout-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c82333;
+}
+
+.option-card {
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  background: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.option-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+section {
+  display: none;
+  padding: 60px 20px;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+section.active {
+  display: block;
+  opacity: 1;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.card {
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  background: #fff;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  margin-top: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+/* Special sections */
+.improve-section {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  padding: 60px 20px;
+}
+
+.job-suggestions-section {
+  background: linear-gradient(135deg, #c2e9fb 0%, #a1c4fd 100%);
+  padding: 60px 20px;
+}
+
+.quick-tips-section {
+  background: linear-gradient(135deg, #c2e9fb 0%, #a1c4fd 100%);
+  padding: 60px 20px;
+}
+
+.improve-section .card,
+.job-suggestions-section .card,
+.quick-tips-section .card {
+  background: white;
+}
+
+.container h1 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.container h2 {
+  color: #333;
+}
+
+.improve-section h2,
+.job-suggestions-section h2,
+.quick-tips-section h2 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}

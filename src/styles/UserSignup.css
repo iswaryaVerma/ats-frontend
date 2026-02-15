@@ -1,0 +1,89 @@
+.user-signup-body {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px 0;
+}
+
+.user-signup-body .card {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+  background: white;
+  margin: 20px;
+}
+
+.user-signup-body .card h3 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.user-signup-body .text-muted {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.user-signup-body .form-group {
+  margin-bottom: 20px;
+}
+
+.user-signup-body .form-group label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.user-signup-body .form-control {
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.user-signup-body .form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.user-signup-body .btn {
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.user-signup-body a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.user-signup-body a:hover {
+  text-decoration: underline;
+}
+
+.alert {
+  padding: 12px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
